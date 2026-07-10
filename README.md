@@ -37,8 +37,8 @@ Entregas já iniciadas ou previstas nesta etapa:
 - criação da pasta `/templates` para modelos reutilizáveis;
 - inclusão do template de História de Usuário em `/templates/template-user_story.md`;
 - criação de `links.md` para concentrar endereços profissionais e técnicos;
-- criação de `SECURITY.md` para explicitar política de dados, segurança e anonimização;
-- criação de `PORTFOLIO.md` para manter um modelo vazio de projetos demonstráveis.
+- criação de `SECURITY.md` para explicitar política de dados e segurança;
+- criação de `PORTFOLIO.md` para manter a relação de projetos demonstráveis.
 
 ---
 
@@ -103,8 +103,6 @@ O objetivo do quadro é reduzir dispersão, controlar dependências entre temas 
 
 ![Quadro Kanban do projeto Transição TI 2026](docs/board_kanban_setup.png)
 
-> A imagem deve permanecer em `docs/board_kanban_setup.png`, conforme a estrutura prevista para evidências visuais do repositório.
-
 ---
 
 ## Templates e documentação reutilizável
@@ -132,11 +130,7 @@ Consulte também:
 
 ## Portfólio demonstrável
 
-Esta seção deve permanecer vazia até que os projetos estejam realmente construídos, publicados e documentados.
-
-A regra é simples:
-
-> Não listar projeto apenas planejado como se já fosse entrega. O portfólio deve demonstrar código, documentação, decisão técnica, evidência visual e resultado verificável.
+O portfólio demonstra código, documentação, decisão técnica, evidência visual e resultado verificável.
 
 | Projeto | Problema trabalhado | Tecnologias efetivamente usadas | Repositório | Página publicada | Artigo relacionado | Status |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -163,38 +157,6 @@ Para o modelo expandido de documentação de portfólio, consulte:
 | BI | Estudar conceitos de indicadores, métricas e visualização; ferramenta ainda a definir | Planejado |
 
 > Ferramentas específicas de BI serão citadas apenas após estudo ou uso prático. Este repositório evita tags ou afirmações que possam sugerir domínio técnico ainda não adquirido.
-
----
-
-## Organização do repositório
-
-```text
-roadmap-transicao-ti/
-├── README.md
-├── links.md
-├── SECURITY.md
-├── PORTFOLIO.md
-├── LICENSE
-├── .gitignore
-├── docs/
-│   └── board_kanban_setup.png
-└── templates/
-    ├── README.md
-    └── template-user_story.md
-```
-
-### Onde colocar cada tipo de informação
-
-| Informação | Local recomendado |
-| --- | --- |
-| Link do template de História de Usuário | Seção [Templates e documentação reutilizável](#templates-e-documentação-reutilizável), `links.md` e `templates/README.md` |
-| Links profissionais | Seção [Links profissionais](#links-profissionais) e arquivo `links.md` |
-| Status atual | Início do README, logo após o sumário |
-| Licença | Seção [Licença](#licença) e arquivo `LICENSE` |
-| Nota final | Última seção do README |
-| Imagem `docs/board_kanban_setup.png` | Seção [Evidência visual do quadro Kanban](#evidência-visual-do-quadro-kanban) |
-| Portfólio demonstrável | Seção [Portfólio demonstrável](#portfólio-demonstrável) e arquivo `PORTFOLIO.md` |
-| Política de dados e segurança | Seção [Política de dados e segurança](#política-de-dados-e-segurança) e arquivo `SECURITY.md` |
 
 ---
 

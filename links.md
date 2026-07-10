@@ -46,22 +46,13 @@ A finalidade é evitar que o `README.md` fique poluído e, ao mesmo tempo, permi
 
 ## Futuros repositórios de portfólio
 
-> Preencher apenas quando os repositórios forem criados.
-
 | Repositório | Finalidade | Link | Status |
 | --- | --- | --- | --- |
-| `sql-lab-supabase` | Laboratório SQL/PostgreSQL/Supabase | A definir | Planejado |
-| `estudos-python-dsa` | Retomada de fundamentos em Python | A definir | Planejado |
-| `automacao-relatorios-python` | Automação de planilhas com Python | A definir | Planejado |
-| `requisitos-bpmn-portfolio` | Requisitos, BPMN e documentação funcional | A definir | Planejado |
-| `n8n-workflows-lab` | Workflows, webhooks e automação com n8n | A definir | Planejado |
-| `web-scraping-lab` | Captura ética de dados públicos | A definir | Planejado |
+| A definir | A definir | A definir | Planejado |
 
 ---
 
 ## Páginas publicadas de projetos
-
-> Preencher apenas quando houver projetos construídos e publicados.
 
 | Projeto | Página publicada | Código | Artigo relacionado | Status |
 | --- | --- | --- | --- | --- |
